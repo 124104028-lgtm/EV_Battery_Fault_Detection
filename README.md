@@ -1,1 +1,0 @@
-# EV_Battery_Fault_Detection
